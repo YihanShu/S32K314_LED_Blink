@@ -1,0 +1,12 @@
+-DINIT_STDBY_RAM
+-DARMCM7_SP
+-I"E:/S32_Project/S32K314_LED_Blink/include"
+-O0
+-g3
+-Wall
+-c
+-fmessage-length=0
+-ffunction-sections
+-fdata-sections
+-mcpu=cortex-m7
+-specs=rdimon.specs

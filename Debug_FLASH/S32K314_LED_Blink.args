@@ -1,0 +1,12 @@
+-T
+"E:/S32_Project/S32K314_LED_Blink/Project_Settings/Linker_Files/S32K314_flash.ld"
+-Wl,-Map,"S32K314_LED_Blink.map"
+-Xlinker
+--gc-sections
+-n
+-mcpu=cortex-m7
+-specs=rdimon.specs
+"./Project_Settings/Startup_Code/boot_header.o"
+"./Project_Settings/Startup_Code/startup_ARMCM7.o"
+"./Project_Settings/Startup_Code/system_ARMCM7.o"
+"./src/main.o"
